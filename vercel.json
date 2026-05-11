@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/webhook.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "index.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/webhook",
+      "dest": "/api/webhook.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ],
+  "env": {
+    "LINE_CHANNEL_SECRET": "64e6d6d8bea1687975c4087d66da0257",
+    "LINE_CHANNEL_ACCESS_TOKEN": "8GQ5fh4eog6v2FV4E1INwwsSPKlgoLQLmm8F8HE5VT6OS1HtGQolPIWmPbxO83J9PbQ1M/yDH+gCyWmSwUR/B8eMa3blE34oNwKz7HlHIPBTYLAbbcKVmJ6oU/X/eUQH02DtaOGOAKMScwE/7iMa7AdB04t89/1O/w1cDnyilFU=",
+    "FIREBASE_URL": "https://joruyagame-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "ANTHROPIC_API_KEY": ""
+  }
+}
